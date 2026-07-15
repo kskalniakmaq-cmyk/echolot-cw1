@@ -64,6 +64,7 @@ function ideaBriefing(idea: Idea, titleOf: (id: string) => string): string {
 export default function Home() {
   const [videoSort, setVideoSort] = useState<"views" | "fragen" | "erfolge">("views");
   const [videoPlatform, setVideoPlatform] = useState<Platform | null>(null);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   const titleOf = useMemo(() => {
     const map = new Map(data.videos.map((v) => [v.id, v.title]));
@@ -104,7 +105,8 @@ export default function Home() {
               </p>
             </div>
           </div>
-          <nav className="scrollbar-none -mb-1 flex min-w-0 flex-1 gap-1 overflow-x-auto pb-1 sm:justify-end">
+          {/* Desktop-Navigation */}
+          <nav className="ml-auto hidden gap-1 md:flex">
             {NAV.map((n) => (
               <a
                 key={n.id}
@@ -115,7 +117,57 @@ export default function Home() {
               </a>
             ))}
           </nav>
+          {/* Mobile: Burger-Button */}
+          <button
+            onClick={() => setMenuOpen((v) => !v)}
+            aria-expanded={menuOpen}
+            aria-label="Menü öffnen"
+            className="ml-auto inline-flex size-9 cursor-pointer items-center justify-center rounded-lg border border-line bg-surface text-foreground md:hidden"
+          >
+            <svg viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+              {menuOpen ? (
+                <>
+                  <path d="M6 6l12 12" />
+                  <path d="M18 6L6 18" />
+                </>
+              ) : (
+                <>
+                  <path d="M4 7h16" />
+                  <path d="M4 12h16" />
+                  <path d="M4 17h16" />
+                </>
+              )}
+            </svg>
+          </button>
         </div>
+
+        {/* Mobile: Dropdown-Menü */}
+        {menuOpen && (
+          <>
+            <div
+              className="fixed inset-0 z-20 md:hidden"
+              onClick={() => setMenuOpen(false)}
+              aria-hidden
+            />
+            <nav className="card-in absolute inset-x-3 top-full z-30 mt-2 overflow-hidden rounded-2xl border border-line bg-surface-2 shadow-2xl shadow-black/60 md:hidden">
+              {NAV.map((n, i) => (
+                <a
+                  key={n.id}
+                  href={`#${n.id}`}
+                  onClick={() => setMenuOpen(false)}
+                  className={`flex items-center justify-between px-4 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-surface active:bg-surface ${
+                    i > 0 ? "border-t border-line/60" : ""
+                  }`}
+                >
+                  {n.label}
+                  <span className="text-muted/60" aria-hidden>
+                    →
+                  </span>
+                </a>
+              ))}
+            </nav>
+          </>
+        )}
       </header>
 
       {/* Intro + KPIs */}
@@ -319,9 +371,9 @@ export default function Home() {
         title={`${data.meta.videoCount} Quellen auf 3 Plattformen`}
         sub="YouTube mit vollen Kommentar-Analysen, Instagram mit den Top-Kommentaren pro Post, TikTok als Engagement-Radar. Auffällig: TikTok hat mit Abstand die höchste Kommentar-Dichte — 2.824 Kommentare auf 81 Tsd. Views (3,5 %) gegenüber ~0,1 % auf YouTube. Dort brennt die Diskussion."
       />
-      <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
-        <div className="flex items-center gap-2">
-          <span className="text-[10px] font-bold uppercase tracking-widest text-muted">
+      <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-4">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="w-full text-[10px] font-bold uppercase tracking-widest text-muted sm:w-auto">
             Plattform:
           </span>
           <button
@@ -348,8 +400,8 @@ export default function Home() {
             </button>
           ))}
         </div>
-        <div className="flex items-center gap-2">
-          <span className="text-[10px] font-bold uppercase tracking-widest text-muted">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="w-full text-[10px] font-bold uppercase tracking-widest text-muted sm:w-auto">
             Sortieren:
           </span>
           {(
@@ -410,6 +462,17 @@ export default function Home() {
                     ? " · Reaktion"
                     : " · Ratgeber"}
               </p>
+              {/* Mobile: kompakte Stats (Desktop zeigt sie rechts als Spalten) */}
+              {v.platform === "youtube" ? (
+                <p className="mt-0.5 text-[10px] font-semibold tabular-nums text-muted/80 sm:hidden">
+                  {v.fragen} Fragen · <span className="text-ok">{v.erfolge} Erfolge</span> ·{" "}
+                  <span className="text-warn">{v.wuensche} Wünsche</span>
+                </p>
+              ) : (
+                <p className="mt-0.5 text-[10px] font-semibold tabular-nums text-accent/90 sm:hidden">
+                  {v.analyzed > 0 ? `${v.analyzed} Kommentare analysiert` : "Metadaten-Radar"}
+                </p>
+              )}
             </div>
             {v.platform === "youtube" ? (
               <div className="hidden shrink-0 gap-4 text-right sm:flex">
