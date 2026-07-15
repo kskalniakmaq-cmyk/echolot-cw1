@@ -1,0 +1,390 @@
+{
+  "meta": {
+    "generatedAt": "2026-07-15",
+    "videoCount": 32,
+    "commentCount": 1500,
+    "questionCount": 143,
+    "storyCount": 89
+  },
+  "videos": [
+    { "id": "-IJh17_1S9w", "platform": "youtube", "title": "Wie ich 1kg Fett pro Woche verliere – WPF erklärt", "views": 1276428, "url": "https://www.youtube.com/watch?v=-IJh17_1S9w", "thumb": "/thumbs/-IJh17_1S9w.jpg", "uploaded": "2024-09-16", "type": "ratgeber", "analyzed": 100, "fragen": 17, "erfolge": 14, "wuensche": 2 },
+    { "id": "VaqqNEBavR0", "platform": "youtube", "title": "In 60 Tagen 30% Fett verlieren (Schritt für Schritt)", "views": 498022, "url": "https://www.youtube.com/watch?v=VaqqNEBavR0", "thumb": "/thumbs/VaqqNEBavR0.jpg", "uploaded": "2025-02-06", "type": "ratgeber", "analyzed": 100, "fragen": 16, "erfolge": 8, "wuensche": 5 },
+    { "id": "4HHmbNWIWrA", "platform": "youtube", "title": "WPF – Über 500 Tsd. Menschen haben mit diesem System abgenommen", "views": 286666, "url": "https://www.youtube.com/watch?v=4HHmbNWIWrA", "thumb": "/thumbs/4HHmbNWIWrA.jpg", "uploaded": "2024-07-31", "type": "ratgeber", "analyzed": 100, "fragen": 10, "erfolge": 11, "wuensche": 4 },
+    { "id": "G74ixziLGhg", "platform": "youtube", "title": "10 tägliche Fettverlust-Routinen, mit denen ich 15 kg abgenommen habe", "views": 245338, "url": "https://www.youtube.com/watch?v=G74ixziLGhg", "thumb": "/thumbs/G74ixziLGhg.jpg", "uploaded": "2024-07-24", "type": "ratgeber", "analyzed": 100, "fragen": 5, "erfolge": 2, "wuensche": 4 },
+    { "id": "0v2UA6NJFZ8", "platform": "youtube", "title": "Wie du einen flachen Bauch bekommst (Schritt-für-Schritt zum Sixpack)", "views": 207979, "url": "https://www.youtube.com/watch?v=0v2UA6NJFZ8", "thumb": "/thumbs/0v2UA6NJFZ8.jpg", "uploaded": "2025-10-26", "type": "ratgeber", "analyzed": 100, "fragen": 5, "erfolge": 17, "wuensche": 5 },
+    { "id": "rw-VFoz_rt0", "platform": "youtube", "title": "So verlierst du endlich Fett! Full Day of WPF", "views": 206708, "url": "https://www.youtube.com/watch?v=rw-VFoz_rt0", "thumb": "/thumbs/rw-VFoz_rt0.jpg", "uploaded": "2024-09-09", "type": "ratgeber", "analyzed": 99, "fragen": 26, "erfolge": 2, "wuensche": 3 },
+    { "id": "z2eXSgHxqAU", "platform": "youtube", "title": "Was ist das beste Cardio? (Doppelt so viel Fettverlust)", "views": 169067, "url": "https://www.youtube.com/watch?v=z2eXSgHxqAU", "thumb": "/thumbs/z2eXSgHxqAU.jpg", "uploaded": "2024-08-28", "type": "ratgeber", "analyzed": 100, "fragen": 2, "erfolge": 2, "wuensche": 22 },
+    { "id": "RQ3aYCGWs_A", "platform": "youtube", "title": "Tagesschau blamiert sich komplett – Protein-Beitrag analysiert", "views": 148953, "url": "https://www.youtube.com/watch?v=RQ3aYCGWs_A", "thumb": "/thumbs/RQ3aYCGWs_A.jpg", "uploaded": "2026-04-16", "type": "reaktion", "analyzed": 100, "fragen": 17, "erfolge": 1, "wuensche": 4 },
+    { "id": "iDCpySWugs4", "platform": "youtube", "title": "ZDF verbreitet Protein-Mythen – dieses Video ist eine Katastrophe", "views": 139196, "url": "https://www.youtube.com/watch?v=iDCpySWugs4", "thumb": "/thumbs/iDCpySWugs4.jpg", "uploaded": "2026-01-18", "type": "reaktion", "analyzed": 100, "fragen": 8, "erfolge": 1, "wuensche": 1 },
+    { "id": "rUucx5uZdzY", "platform": "youtube", "title": "SkinnyTok – Wie gesund ist dünn sein wirklich?", "views": 99194, "url": "https://www.youtube.com/watch?v=rUucx5uZdzY", "thumb": "/thumbs/rUucx5uZdzY.jpg", "uploaded": "2025-09-28", "type": "reaktion", "analyzed": 71, "fragen": 9, "erfolge": 2, "wuensche": 1 },
+    { "id": "koe0fYzwJik", "platform": "youtube", "title": "Du bist nicht schwach – mein System, um weniger Süßigkeiten zu essen", "views": 76557, "url": "https://www.youtube.com/watch?v=koe0fYzwJik", "thumb": "/thumbs/koe0fYzwJik.jpg", "uploaded": "2024-07-21", "type": "ratgeber", "analyzed": 100, "fragen": 7, "erfolge": 5, "wuensche": 0 },
+    { "id": "69IzRoVbdUw", "platform": "youtube", "title": "Fressattacken schnell loswerden (3 einfache Schritte)", "views": 70932, "url": "https://www.youtube.com/watch?v=69IzRoVbdUw", "thumb": "/thumbs/69IzRoVbdUw.jpg", "uploaded": "2025-01-19", "type": "ratgeber", "analyzed": 100, "fragen": 7, "erfolge": 9, "wuensche": 2 },
+    { "id": "7HvhLiBTlA4", "platform": "youtube", "title": "Ozempic & Co.: Die ganze Wahrheit über die Abnehmspritzen", "views": 54590, "url": "https://www.youtube.com/watch?v=7HvhLiBTlA4", "thumb": "/thumbs/7HvhLiBTlA4.jpg", "uploaded": "2024-08-07", "type": "ratgeber", "analyzed": 88, "fragen": 8, "erfolge": 12, "wuensche": 2 },
+    { "id": "V6Qk5xY4HYA", "platform": "youtube", "title": "Wenn du Fressattacken hast, schau dieses Video – der Stressessen-Cheatcode", "views": 33568, "url": "https://www.youtube.com/watch?v=V6Qk5xY4HYA", "thumb": "/thumbs/V6Qk5xY4HYA.jpg", "uploaded": "2024-07-10", "type": "ratgeber", "analyzed": 92, "fragen": 6, "erfolge": 2, "wuensche": 0 },
+    { "id": "Das2osksW9G", "platform": "instagram", "title": "Alles hat zwei Seiten. Ich bin stolz auf das, was sie geschafft hat.", "views": 0, "likes": 47724, "commentTotal": 37900, "url": "https://www.instagram.com/p/Das2osksW9G/", "thumb": "/thumbs/ig_Das2osksW9G.jpg", "uploaded": "2026-07-12", "type": "community", "analyzed": 15, "fragen": 0, "erfolge": 0, "wuensche": 0 },
+    { "id": "DaryNHiMgMK", "platform": "instagram", "title": "[In 42 min wird ausgelost] Shaker-Verlosung mit Laura (Anzeige)", "views": 0, "likes": 17504, "commentTotal": 13101, "url": "https://www.instagram.com/p/DaryNHiMgMK/", "thumb": "/thumbs/ig_DaryNHiMgMK.jpg", "uploaded": "2026-07-12", "type": "community", "analyzed": 15, "fragen": 1, "erfolge": 0, "wuensche": 1 },
+    { "id": "DaxMSfescMM", "platform": "instagram", "title": "Ungeplantes Video (offensichtlich). Aber da ich alles mit euch teile, dann auch das.", "views": 0, "likes": 17837, "commentTotal": 2894, "url": "https://www.instagram.com/p/DaxMSfescMM/", "thumb": "/thumbs/ig_DaxMSfescMM.jpg", "uploaded": "2026-07-14", "type": "community", "analyzed": 15, "fragen": 0, "erfolge": 0, "wuensche": 0 },
+    { "id": "Dan2S8lsSEe", "platform": "instagram", "title": "Reel vom 10.07. — Community-Verteidigung (ohne Caption)", "views": 0, "likes": 16942, "commentTotal": 1102, "url": "https://www.instagram.com/p/Dan2S8lsSEe/", "thumb": "/thumbs/ig_Dan2S8lsSEe.jpg", "uploaded": "2026-07-10", "type": "community", "analyzed": 15, "fragen": 0, "erfolge": 1, "wuensche": 0 },
+    { "id": "Dau8SSFMyWd", "platform": "instagram", "title": "Schnitzeljagd auf Zypern mit den Romi-Produkten", "views": 0, "likes": 16646, "commentTotal": 285, "url": "https://www.instagram.com/p/Dau8SSFMyWd/", "thumb": "/thumbs/ig_Dau8SSFMyWd.jpg", "uploaded": "2026-07-13", "type": "community", "analyzed": 15, "fragen": 1, "erfolge": 0, "wuensche": 1 },
+    { "id": "DavkIX4MNod", "platform": "instagram", "title": "Kein Spoiler", "views": 0, "likes": 12906, "commentTotal": 5106, "url": "https://www.instagram.com/p/DavkIX4MNod/", "thumb": "/thumbs/ig_DavkIX4MNod.jpg", "uploaded": "2026-07-13", "type": "community", "analyzed": 15, "fragen": 0, "erfolge": 0, "wuensche": 2 },
+    { "id": "Daw_uC_M8de", "platform": "instagram", "title": "Das muss nicht (so) sein 😅", "views": 0, "likes": 7126, "commentTotal": 635, "url": "https://www.instagram.com/p/Daw_uC_M8de/", "thumb": "/thumbs/ig_Daw_uC_M8de.jpg", "uploaded": "2026-07-14", "type": "community", "analyzed": 15, "fragen": 0, "erfolge": 0, "wuensche": 0 },
+    { "id": "DayIslZMbNW", "platform": "instagram", "title": "Laura von more bitte nicht töten ist kein Spoiler Oke?", "views": 0, "likes": 6764, "commentTotal": 3671, "url": "https://www.instagram.com/p/DayIslZMbNW/", "thumb": "/thumbs/ig_DayIslZMbNW.jpg", "uploaded": "2026-07-14", "type": "community", "analyzed": 15, "fragen": 0, "erfolge": 0, "wuensche": 3 },
+    { "id": "DawtMnDst6g", "platform": "instagram", "title": "Manchmal weiss man nicht ganz… (Body-Shaming-Reaktion)", "views": 0, "likes": 4615, "commentTotal": 130, "url": "https://www.instagram.com/p/DawtMnDst6g/", "thumb": "/thumbs/ig_DawtMnDst6g.jpg", "uploaded": "2026-07-14", "type": "community", "analyzed": 15, "fragen": 0, "erfolge": 0, "wuensche": 0 },
+    { "id": "Da0D-Lfskv1", "platform": "instagram", "title": "Zum Glück kann uns keiner feuern", "views": 0, "likes": 4469, "commentTotal": 2166, "url": "https://www.instagram.com/p/Da0D-Lfskv1/", "thumb": "/thumbs/ig_Da0D-Lfskv1.jpg", "uploaded": "2026-07-15", "type": "community", "analyzed": 15, "fragen": 0, "erfolge": 0, "wuensche": 4 },
+    { "id": "7662712208203336993", "platform": "tiktok", "title": "Wer ist so widerlich?", "views": 81500, "likes": 5415, "commentTotal": 2824, "url": "https://www.tiktok.com/@christian.wolf/video/7662712208203336993", "thumb": "/thumbs/tt_7662712208203336993.jpg", "uploaded": "2026-07-15", "type": "community", "analyzed": 0, "fragen": 0, "erfolge": 0, "wuensche": 0 },
+    { "id": "7662724925450407201", "platform": "tiktok", "title": "Oace & more Gründer können nichat gekündigt werden", "views": 76700, "likes": 4620, "commentTotal": 1932, "url": "https://www.tiktok.com/@christian.wolf/video/7662724925450407201", "thumb": "/thumbs/tt_7662724925450407201.jpg", "uploaded": "2026-07-15", "type": "community", "analyzed": 0, "fragen": 0, "erfolge": 0, "wuensche": 0 },
+    { "id": "7662696811534093601", "platform": "tiktok", "title": "Antwort auf @Mark Huus | Founder", "views": 48500, "likes": 1616, "commentTotal": 100, "url": "https://www.tiktok.com/@christian.wolf/video/7662696811534093601", "thumb": "/thumbs/tt_7662696811534093601.jpg", "uploaded": "2026-07-15", "type": "community", "analyzed": 0, "fragen": 0, "erfolge": 0, "wuensche": 0 },
+    { "id": "7662713997015239968", "platform": "tiktok", "title": "Wer will geheimer Tester werden? Sonntag 11 Uhr mit 30% Rabatt", "views": 37500, "likes": 1707, "commentTotal": 194, "url": "https://www.tiktok.com/@christian.wolf/video/7662713997015239968", "thumb": "/thumbs/tt_7662713997015239968.jpg", "uploaded": "2026-07-15", "type": "community", "analyzed": 0, "fragen": 0, "erfolge": 0, "wuensche": 0 },
+    { "id": "7662736794156338464", "platform": "tiktok", "title": "TikTok vom 15.07. (Launch-Teaser)", "views": 31900, "likes": 2415, "commentTotal": 253, "url": "https://www.tiktok.com/@christian.wolf/video/7662736794156338464", "thumb": "/thumbs/tt_7662736794156338464.jpg", "uploaded": "2026-07-15", "type": "community", "analyzed": 0, "fragen": 0, "erfolge": 0, "wuensche": 0 },
+    { "id": "7662702869769948448", "platform": "tiktok", "title": "TikTok vom 15.07. (Launch-Teaser)", "views": 30300, "likes": 2682, "commentTotal": 1052, "url": "https://www.tiktok.com/@christian.wolf/video/7662702869769948448", "thumb": "/thumbs/tt_7662702869769948448.jpg", "uploaded": "2026-07-15", "type": "community", "analyzed": 0, "fragen": 0, "erfolge": 0, "wuensche": 0 },
+    { "id": "7662741944526785824", "platform": "tiktok", "title": "TikTok vom 15.07. (Launch-Teaser)", "views": 26800, "likes": 1776, "commentTotal": 181, "url": "https://www.tiktok.com/@christian.wolf/video/7662741944526785824", "thumb": "/thumbs/tt_7662741944526785824.jpg", "uploaded": "2026-07-15", "type": "community", "analyzed": 0, "fragen": 0, "erfolge": 0, "wuensche": 0 },
+    { "id": "7662692601585356064", "platform": "tiktok", "title": "TikTok vom 15.07. (Launch-Teaser)", "views": 25300, "likes": 1345, "commentTotal": 191, "url": "https://www.tiktok.com/@christian.wolf/video/7662692601585356064", "thumb": "/thumbs/tt_7662692601585356064.jpg", "uploaded": "2026-07-15", "type": "community", "analyzed": 0, "fragen": 0, "erfolge": 0, "wuensche": 0 }
+  ],
+  "ideas": [
+    {
+      "id": "trainingsplan",
+      "title": "Trainingsplan-Serie: Krafttraining für Frauen & Einsteiger",
+      "pitch": "Der mit Abstand häufigste Wunsch quer durch alle Videos: ein konkreter Trainingsplan zum Folgen — besonders für Frauen und fürs Training zuhause. Chris erklärt Ernährung meisterhaft, beim Training fehlt der Community die Anleitung.",
+      "format": "Video-Serie + PDF-Plan als Lead-Magnet",
+      "score": 92,
+      "tags": ["Training", "Frauen", "Serie"],
+      "evidence": [
+        { "v": "rw-VFoz_rt0", "likes": 15, "text": "Könntest du bitte ein Video zum Training machen? Trainingsplan etc. Danke" },
+        { "v": "z2eXSgHxqAU", "likes": 3, "text": "Bitte Krafttraining für Frauen. Evtl. auch für zuhause? Die wichtigsten Übung also was man unbedingt machen sollte!" },
+        { "v": "VaqqNEBavR0", "likes": 3, "text": "Wann kommt den ein Trainingsvideo bzw. Trainingsplan für Leute die eine Linie zum folgen brauchen? Das wäre noch geil" },
+        { "v": "z2eXSgHxqAU", "likes": 0, "text": "Kannst du bitte ein Krafttraining machen für Frauen, Beine, Bauch, Arme, Po und Rücken was wirklich effektiv ist mit 3x die Woche?" },
+        { "v": "0v2UA6NJFZ8", "likes": 0, "text": "Könntest du ein Video machen was man machen muss wenn man 185 groß ist und übergewichtig ist, wie man trainieren sollte damit man Muskeln aufbaut und Fett abnimmt" }
+      ]
+    },
+    {
+      "id": "vorerkrankungen",
+      "title": "Abnehmen mit Vorerkrankung & Medikamenten (Arzt-Kollab)",
+      "pitch": "Auffällig viele Kommentare kommen von Menschen mit Sonderfällen: Stillzeit, Lipödem, Diabetes, Schilddrüse, ADHS, nach OPs. Sie fühlen sich von Standard-Ratgebern nicht abgeholt — ein Video mit ärztlicher Begleitung wäre ein Vertrauens-Booster.",
+      "format": "Video mit Gast-Arzt + Disclaimer-Kapitel",
+      "score": 81,
+      "tags": ["Gesundheit", "Vertrauen", "Kollab"],
+      "evidence": [
+        { "v": "4HHmbNWIWrA", "likes": 5, "text": "Hast du zufällig auch Tipps zum Abnehmen während der Stillzeit? Nein, nicht jeder nimmt automatisch durchs Stillen ab…" },
+        { "v": "7HvhLiBTlA4", "likes": 1, "text": "Ich habe Lipödem und bin jetzt auf 1500 Kal runter. Eiweiss meist bei 160 g…" },
+        { "v": "7HvhLiBTlA4", "likes": 0, "text": "Was mich besonders interessiert ist das Zusammenspiel von Ozempic und weiteren Medikamenten wie beispielsweise der Pille oder Schilddrüsenmedikamenten." },
+        { "v": "VaqqNEBavR0", "likes": 0, "text": "Gilt die Eiweißmenge von 1.5–2 auch für einen der eine neue Niere bekommen hat?" },
+        { "v": "V6Qk5xY4HYA", "likes": 0, "text": "Ich folge Dir erst seit zwei Tagen, wir haben auch kurz geschrieben zum Thema ADHS." }
+      ]
+    },
+    {
+      "id": "umfeld-sabotage",
+      "title": "Wenn dein Umfeld nicht mitzieht: Partner, Familie, Pausenraum",
+      "pitch": "Chris' Kernbotschaft ist 'Umfeld statt Willenskraft' — aber was, wenn das Umfeld Menschen sind? Partner, die sabotieren, Süßigkeiten im Pausenraum, Großfamilien am Esstisch. Die Kommentare liefern die Story-Hooks frei Haus.",
+      "format": "Video + Community-Stories als Aufhänger",
+      "score": 76,
+      "tags": ["Heißhunger", "Psychologie", "Alltag"],
+      "evidence": [
+        { "v": "V6Qk5xY4HYA", "likes": 6, "text": "Mein Kopf sagt mir jeden Samstag nach der Arbeit in einen Supermarkt zu fahren um nur leckere Sachen einzukaufen die ich das ganze Wochenende esse." },
+        { "v": "koe0fYzwJik", "likes": 1, "text": "Mein Mann unterstützt das nicht und meint warum sollen wir 'leiden' oder 'dann musst dich halt zügeln'." },
+        { "v": "V6Qk5xY4HYA", "likes": 1, "text": "Wie soll man denn mit Triggerfoods auf der Arbeit umgehen? Die Schoggi in Kombi mit Stress und nur dem einen Pausenraum macht mich fertig…" },
+        { "v": "V6Qk5xY4HYA", "likes": 1, "text": "Wie würdest du das machen wenn du in einer Großfamilie lebst und alle den ganzen Tag essen?" },
+        { "v": "VaqqNEBavR0", "likes": 0, "text": "Ich habe gemerkt, dass ich süße Snacks vor allem als Nervennahrung nutze wenn es sehr stressig ist. Hast du Tipps dagegen?" }
+      ]
+    },
+    {
+      "id": "vegan",
+      "title": "WPF vegan, vegetarisch & bei Unverträglichkeiten",
+      "pitch": "Laktose, Gluten, vegan — ein wiederkehrender Schmerzpunkt, der Menschen aktiv vom Einstieg abhält. Gleichzeitig ein direktes Produkt-Signal an More Nutrition: Die Nachfrage nach veganen Alternativen ist da und artikuliert sich höflich, aber beharrlich.",
+      "format": "Video + FAQ-Seite; Produkt-Insight für More",
+      "score": 71,
+      "tags": ["Ernährung", "Produkt-Insight", "FAQ"],
+      "evidence": [
+        { "v": "4HHmbNWIWrA", "likes": 3, "text": "Hey Cristian, plant ihr noch mehr für Veganer? Hab mir mal das vegane Protein bestellt, bin sehr gespannt." },
+        { "v": "G74ixziLGhg", "likes": 0, "text": "Kannst du bitte auch mal ein Video machen wo du deine Proteine rein vegetarisch deckst? 🥺" },
+        { "v": "-IJh17_1S9w", "likes": 0, "text": "Gibt es das Sahneprotein auch in Vegan oder eine Alternative dafür? Ich vertrage leider keine Milch." },
+        { "v": "RQ3aYCGWs_A", "likes": 0, "text": "Mag die More Sachen, kann sie aber nicht nehmen weil ich sowohl gluten- als auch laktoseintolerant bin." },
+        { "v": "rw-VFoz_rt0", "likes": 0, "text": "Ich muss mich glutenfrei ernähren und bräuchte eigentlich Rezepte, um das nachzumachen — gibts da ne Alternative?" }
+      ]
+    },
+    {
+      "id": "lege-podcast",
+      "title": "Podcast / Kollab mit Sebastian Lege",
+      "pitch": "Der likestärkste Einzelwunsch der Stichprobe — und strategisch klug: Lege ist die bekannteste deutsche Stimme gegen Lebensmittel-Tricks, die Schnittmenge zur Zuckerlobby-Kritik ist riesig. Ein Gespräch statt Konfrontation würde beide Communities verbinden.",
+      "format": "Podcast-Folge oder YouTube-Gespräch",
+      "score": 66,
+      "tags": ["Kollab", "Reichweite"],
+      "evidence": [
+        { "v": "iDCpySWugs4", "likes": 17, "text": "Wann kommt der Podcast mit Sebastian Lege?" }
+      ]
+    },
+    {
+      "id": "schichtdienst",
+      "title": "WPF im Schichtdienst & bei Nachtschichten",
+      "pitch": "Pflege, Produktion, Rettungsdienst: Immer wieder fragen Schichtarbeiter, wie sie das Mahlzeiten-Timing an rotierende Dienste anpassen. Eine unterversorgte, loyale Zielgruppe — und ein Thema, das kein anderer Fitness-Kanal sauber bedient.",
+      "format": "Video + Kapitel im E-Book/FAQ",
+      "score": 62,
+      "tags": ["WPF", "Alltag", "Nische"],
+      "evidence": [
+        { "v": "-IJh17_1S9w", "likes": 0, "text": "Hast du eventuell Tipps für Dauernachtschichtler? Ist ja n komplett anderer Rhythmus" },
+        { "v": "-IJh17_1S9w", "likes": 0, "text": "Frage mich nur, ob ich auch zwischen der Standardform und der Mischform hin und her wechseln kann (aufgrund meiner Arbeitsschichten)" },
+        { "v": "-IJh17_1S9w", "likes": 0, "text": "Könntest Du Tipps für Personen im Schichtdienst raushauen" }
+      ]
+    },
+    {
+      "id": "alkohol",
+      "title": "Alkohol & Abnehmen — das deutsche Tabuthema",
+      "pitch": "Explizit gewünscht, mit Verweis auf englische Vorbilder (Huberman): Wie viel bremst Alkohol wirklich? Feierabendbier, Wochenende, soziale Anlässe — maximal alltagsnah und bislang eine Lücke im Kanal.",
+      "format": "Einzelvideo, Listicle-tauglich",
+      "score": 58,
+      "tags": ["Ernährung", "Lücke im Kanal"],
+      "evidence": [
+        { "v": "-IJh17_1S9w", "likes": 6, "text": "Kannst du bitte nochmal Alkohol und Fitness/Abnehmen thematisieren? Habe da ein cooles Video von Andrew Huberman gesehen, allerdings auf Englisch." }
+      ]
+    },
+    {
+      "id": "kinder",
+      "title": "Familien-Special: Kinder, Schule & gesundes Essen",
+      "pitch": "Eltern fragen nach WPF für Kinder, Pausenbroten und dem Umgang mit übergewichtigen Kindern in der Familie. Anschlussfähig an Chris' bestehendes Zucker-und-Kinder-Video — als Serie gedacht ein Community-Bindungsthema.",
+      "format": "Video-Reihe mit Romina als Co-Host",
+      "score": 54,
+      "tags": ["Familie", "Serie"],
+      "evidence": [
+        { "v": "-IJh17_1S9w", "likes": 1, "text": "Kannst du mir sagen, ob WPF auch schon für Kinder geeignet ist? Mein Neffe ist 11 und wiegt bereits über 70 kg." },
+        { "v": "VaqqNEBavR0", "likes": 0, "text": "Wie sieht es mit dem Thema 'Essen für die Schule' aus? Meine Tochter geht in die Grundschule und ist angehalten, ein gesundes Essen mitzunehmen." }
+      ]
+    },
+    {
+      "id": "kfa",
+      "title": "Körperfettanteil selbst bestimmen (ohne teure Waage)",
+      "pitch": "Chris argumentiert oft mit KFA-Phasen — die Community weiß aber nicht, wie sie ihren eigenen Wert bestimmen soll. Kurzes How-to-Video, das eine echte Verständnislücke in seinen bestehenden Ratgebern schließt.",
+      "format": "Kurzes Tool-Video oder Short-Serie",
+      "score": 48,
+      "tags": ["Training", "How-to"],
+      "evidence": [
+        { "v": "0v2UA6NJFZ8", "likes": 3, "text": "Kannst du bitte ein Video machen wie du deinen Körperfettanteil ausrechnest? 😊" },
+        { "v": "rw-VFoz_rt0", "likes": 0, "text": "Wenn du dich auf einer Waage wiegst, die lediglich das Gewicht anzeigt, woher weißt du dann, ob du Fett und nicht Muskeln abgenommen hast?" }
+      ]
+    },
+    {
+      "id": "supplemente",
+      "title": "Creatin & Supplemente: Was passt zu WPF?",
+      "pitch": "Grundsatzfragen zu Creatin, Whey-Auswahl und sinnvollen Basics tauchen verstreut immer wieder auf. Ein Überblicksvideo bündelt sie — und ist zugleich der natürlichste Product-Fit des ganzen Kanals.",
+      "format": "Einzelvideo + Kaufberatungs-FAQ",
+      "score": 44,
+      "tags": ["Supplemente", "Product-Fit"],
+      "evidence": [
+        { "v": "rUucx5uZdzY", "likes": 2, "text": "Kannst du was zu Creatin und Supplementen machen? Welche passen zu einer WPF-Routine um Gewicht zu verlieren und fitter zu werden." },
+        { "v": "RQ3aYCGWs_A", "likes": 0, "text": "Möchte nun mal More probieren, welches Whey würdest du mir da empfehlen was super schmeckt?" }
+      ]
+    },
+    {
+      "id": "flavor-comeback",
+      "title": "Flavor-Comeback-Voting als Instagram-Serie",
+      "pitch": "Die IG-Kommentare sind voll mit konkreten Sorten-Wünschen — vom Rhabarber-Zerup-Comeback bis zur After-Eight-Eiskaffee-Idee. Ein regelmäßiges Community-Voting ('Ihr entscheidet, was zurückkommt') macht aus diesem Rauschen ein Format — und aus Produktentscheidungen Content.",
+      "format": "IG-Reel-Serie + Story-Voting; direktes Produkt-Signal an More",
+      "score": 57,
+      "tags": ["Instagram", "Produkt-Insight", "Community"],
+      "evidence": [
+        { "v": "Da0D-Lfskv1", "likes": 0, "text": "Kann sich mal jemand dafür einsetzen, dass der Rhabarbersirup wieder zurückkommt? Ich finde, der ist der aller allerbeste." },
+        { "v": "DavkIX4MNod", "likes": 0, "text": "WPF — Ich liebe Rhabarber aber leider gibt es denn nicht immer" },
+        { "v": "DaryNHiMgMK", "likes": 0, "text": "Könntet ihr mal versuchen: Ice Coffee à la After Eight… Coffee, Dark Chocolate, Minze?" },
+        { "v": "DayIslZMbNW", "likes": 0, "text": "Milkycchino Crispy Cream würde ich so gern probieren 😍 ist leider immer ausverkauft 😓" }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "shake-ersatz",
+      "question": "Kann ich den Shake ersetzen — Magerquark, Porridge, Brot?",
+      "note": "Der häufigste Fragen-Cluster überhaupt. Die Community will Flexibilität im System, ist sich aber unsicher, was 'erlaubt' ist. Prädestiniert für ein FAQ-Pin oder ein kurzes Regel-Video ('Das Prinzip statt der Produkte').",
+      "count": 7,
+      "topLikes": 42,
+      "evidence": [
+        { "v": "4HHmbNWIWrA", "likes": 42, "text": "WPF funktioniert aber ich trinke morgens keinen Shake sondern esse einfach einen Magerquark mit Chunky und Beeren. Erfüllt auch seinen Zweck 😊" },
+        { "v": "-IJh17_1S9w", "likes": 0, "text": "Würde dann ein Porridge den Shake ersetzen?" },
+        { "v": "-IJh17_1S9w", "likes": 0, "text": "Kann ich am Morgen auch eine Scheibe Körnerbrot mit Light-Frischkäse essen und dann einen Shake?" },
+        { "v": "4HHmbNWIWrA", "likes": 0, "text": "Würde es einen Unterschied machen wenn ich an manchen Tagen morgens einen Proteinshake trinke oder mal Magerquark mit Früchten und Flohsamenschalen esse?" }
+      ]
+    },
+    {
+      "id": "kalorien-mathe",
+      "question": "Wie rechne ich meine Kalorien richtig — Grundumsatz, Sport, Verteilung?",
+      "note": "Die 1600-kcal-Faustregel wirft Anschlussfragen auf: Zählt Sport extra? Wie verteile ich auf kleine/große Mahlzeit? Zählt Gemüse? Ein Rechen-Beispiel-Video oder ein simpler Rechner auf der Website würde das dauerhaft lösen.",
+      "count": 9,
+      "topLikes": 1,
+      "evidence": [
+        { "v": "-IJh17_1S9w", "likes": 0, "text": "Meinst du mit den pauschalen 1600kcal den Grundumsatz ohne Sport? Sollte man die verbrannten Kalorien als On-top-Defizit sehen?" },
+        { "v": "VaqqNEBavR0", "likes": 1, "text": "Wenn du in jeder Mahlzeit 20–50g Eiweiß hast und zwei Shakes am Tag trinkst, wie kommst du dann auf 200g?" },
+        { "v": "rw-VFoz_rt0", "likes": 1, "text": "Wie hoch sollte der Kalorienverbrauch als Mann bei den Mahlzeiten jeweils haben, also bei der kleinen sowie auch bei der großen?" },
+        { "v": "4HHmbNWIWrA", "likes": 0, "text": "Kurze Frage zu Gemüse: sollte man hier die Kalorien auch mit berücksichtigen, z.B. von Gurke, Tomate, Paprika?" }
+      ]
+    },
+    {
+      "id": "shake-timing",
+      "question": "Wie viele Shakes, und wann — geht auch 1 statt 2? Nach dem Training?",
+      "note": "Direkt an die WPF-Mechanik gekoppelt: Anzahl, doppelte Portionen, Abend-Training. Zeigt, dass das System verstanden werden WILL — die Leute optimieren aktiv, statt abzuspringen.",
+      "count": 6,
+      "topLikes": 0,
+      "evidence": [
+        { "v": "-IJh17_1S9w", "likes": 0, "text": "Müssen es immer 2 Shakes sein oder reicht auch 1 Shake, 1 kleine und 1 große Mahlzeit, wenn man auf ausreichend Protein kommt?" },
+        { "v": "-IJh17_1S9w", "likes": 0, "text": "Deine beiden Shakes sind quasi doppelte Portionen, also doppelt soviel wie auf der Packung steht?" },
+        { "v": "-IJh17_1S9w", "likes": 0, "text": "Was ist wenn man 18–19 Uhr gegessen hat und danach noch ins Gym geht — sollte ich dann noch einen Shake auf die Nacht nehmen?" }
+      ]
+    },
+    {
+      "id": "ohne-sport",
+      "question": "Funktioniert WPF auch ohne Sport / ohne Gym?",
+      "note": "Betrifft genau die Einsteiger-Zielgruppe mit der größten Hemmschwelle. Eine klare Antwort ('Ja, und so skalierst du später rein') senkt die Einstiegshürde messbar.",
+      "count": 3,
+      "topLikes": 0,
+      "evidence": [
+        { "v": "-IJh17_1S9w", "likes": 0, "text": "Ganz doof gefragt: nützt die WPF-Diät auch wenn man nicht besonders viel Bewegung hat im Alltag und momentan auch nicht ins Gym kann?" },
+        { "v": "iDCpySWugs4", "likes": 0, "text": "Ich bin stark übergewichtig. Deshalb wollte ich gelenkschonend Schwimmen anfangen und Wassergymnastik ausprobieren. Das zählt also nicht als Kraftsport?" }
+      ]
+    },
+    {
+      "id": "was-ist-wpf",
+      "question": "Was ist WPF überhaupt?",
+      "note": "Taucht wortgleich mehrfach unter dem Full-Day-Video auf: Neue Zuschauer landen mitten im System ohne Einstieg. Ein gepinnter Kommentar mit Erklär-Link unter jedem WPF-Video wäre eine Nulllkosten-Maßnahme gegen Absprünge.",
+      "count": 2,
+      "topLikes": 0,
+      "evidence": [
+        { "v": "rw-VFoz_rt0", "likes": 0, "text": "Was ist WPF?" },
+        { "v": "rw-VFoz_rt0", "likes": 0, "text": "Was heißt WPF?" }
+      ]
+    },
+    {
+      "id": "wiedereinstieg",
+      "question": "Krankheit, Urlaub, Rückschlag — wie steige ich wieder ein?",
+      "note": "Erkältung, Stagnation nach OP, Jo-Jo-Angst: Die Frage nach dem Wiedereinstieg nach Unterbrechungen kommt in verschiedenen Formen. Gutes Thema, weil es Ehrlichkeit signalisiert statt Dauermotivation.",
+      "count": 4,
+      "topLikes": 0,
+      "evidence": [
+        { "v": "0v2UA6NJFZ8", "likes": 0, "text": "Angenommen du hattest eine Erkältung — wie steigst du ein, läufst du da auch deine 7–10k Schritte oder eher weniger?" },
+        { "v": "rUucx5uZdzY", "likes": 0, "text": "Hat jemand ein Tipp, wenn man 30kg abgenommen hat und es fehlen noch 3–4kg, aber es geht nicht runter?" }
+      ]
+    }
+  ],
+  "myths": [
+    {
+      "id": "whey-leber",
+      "claim": "Whey-Protein ist lebertoxisch",
+      "note": "Taucht als ernst gemeinte Frage unter dem WPF-Video auf. Studienlage: Bei Gesunden gibt es keine Evidenz für Leberschäden durch Whey in üblichen Mengen. Klassischer Fall für ein kurzes Richtigstellungs-Short.",
+      "evidence": { "v": "4HHmbNWIWrA", "likes": 2, "text": "Was sagst du zum Thema Lebertoxizität von Whey Protein? (Bin da selber noch zu keinem Fazit gekommen)" }
+    },
+    {
+      "id": "eiweiss-altern",
+      "claim": "Tierisches Eiweiß lässt schneller altern",
+      "note": "Beruft sich auf den 'Ernährungskompass' — populäres Buch, große Reichweite. Die zugrunde liegenden Studien (mTOR/IGF-1) werden dort stark vereinfacht. Ideal, weil Chris hier ein Buch statt eines Influencers einordnen kann.",
+      "evidence": { "v": "G74ixziLGhg", "likes": 0, "text": "Laut dem Buch 'Der Ernährungskompass' gibt es Experimente, dass tierisches Eiweiß einen schneller altern lässt…" }
+    },
+    {
+      "id": "omega6",
+      "claim": "Sonnenblumenöl/Omega-6 in den Produkten wirkt entzündungsfördernd",
+      "note": "Direkt auf More-Produkte gemünzt und damit geschäftsrelevant. Die Omega-6-Entzündungs-These gilt in der aktuellen Studienlage als stark überzeichnet. Verdient eine fundierte Antwort statt Löschung — die Frage kommt aus der eigenen Kundschaft.",
+      "evidence": { "v": "-IJh17_1S9w", "likes": 1, "text": "Die Produkte sind mir leider zu Omega-6-lastig. In dem Fall verschwindet ggf. das Fett, aber die Entzündungswerte können ansteigen." }
+    },
+    {
+      "id": "obst-zucker",
+      "claim": "Obst ist eine Zuckerbombe — lieber komplett meiden",
+      "note": "Unter dem Sixpack-Video wird Chris' eigene Obst-Empfehlung mit der DGE gekontert ('60g Zucker in einer Mahlzeit'). Fruchtzucker im ganzen Obst ≠ freier Zucker — sauber erklärbar und nah an seinem Kernthema Zucker.",
+      "evidence": { "v": "0v2UA6NJFZ8", "likes": 2, "text": "500g Blaubeeren, 1 Apfel u. 1 Banane — Glückwunsch, da bist Du nur durch das Obst bei ca. 60g Zucker in nur einer Mahlzeit." }
+    },
+    {
+      "id": "banane-blutzucker",
+      "claim": "Bananen treiben den Blutzucker — besser weglassen",
+      "note": "Blutzucker-Panik erreicht inzwischen sogar Bananen. Glykämische Last im Kontext einer Mahlzeit wird konsequent ignoriert. Anschlussfähig an Chris' Anti-Insulin-Mythen-Linie.",
+      "evidence": { "v": "rw-VFoz_rt0", "likes": 2, "text": "Bananen sind gesund, kein Thema. Aber sie treiben den Blutzuckerspiegel enorm nach oben. Ich versuche sie nur selten zu essen." }
+    },
+    {
+      "id": "shake-dick",
+      "claim": "Proteinshakes machen ohne Sport dick",
+      "note": "Hat eine Kommentatorin nachweislich jahrelang vom Abnehmen abgehalten — das reale Schadpotenzial solcher Mythen in einem Satz. Stark als emotionaler Aufhänger für ein Video.",
+      "evidence": { "v": "-IJh17_1S9w", "likes": 1, "text": "Es hieß man muss Sport machen, sonst nimmt man nicht ab. Und durch diese Shakes nimmt man zu, nicht ab… Hab ich damit wieder aufgehört." }
+    },
+    {
+      "id": "friss-die-haelfte",
+      "claim": "'Friss die Hälfte' ist eine völlig legitime Diät",
+      "note": "Unter dem SkinnyTok-Video verteidigt. FdH ignoriert Proteinbedarf und Sättigung — exakt der Mechanismus, der Jo-Jo und Muskelverlust produziert. Passt perfekt als Follow-up zur SkinnyTok-Debatte.",
+      "evidence": { "v": "rUucx5uZdzY", "likes": 1, "text": "Friss die Hälfte ist doch eine völlig legitime Diät?! Was hat die denn?" }
+    },
+    {
+      "id": "esssucht-entzug",
+      "claim": "Esssucht verschwindet durch Entzug wie beim Rauchen",
+      "note": "Verständliche, aber gefährliche Analogie unter dem Fressattacken-Video: Essen lässt sich nicht 'absetzen'. Restriktion triggert Binges — genau Chris' Botschaft, hier direkt aus der Community heraus korrigierbar.",
+      "evidence": { "v": "69IzRoVbdUw", "likes": 0, "text": "Ist das nicht auch wie beim Rauchen? Dass man die Esssucht durch Entzug nach einer Zeit automatisch loswird?" }
+    },
+    {
+      "id": "suessstoff-kinder",
+      "claim": "Acesulfam K & Sucralose schädigen den Stoffwechsel von Kindern",
+      "note": "Direkt unter Chris' eigenem Instagram-Reel — die Süßstoff-Panik erreicht also längst sein eigenes Publikum, mit konkretem Produktbezug (Zerup). Genau sein Kernthema, genau seine Bühne: Richtigstellung mit Studienlage statt Kommentar-Löschung.",
+      "evidence": { "v": "Dan2S8lsSEe", "likes": 0, "text": "Schaut bitte nach den Inhaltsstoffen vom Zirup — Acesulfam K und Sucralose… Schädlich und definitiv nicht gut." }
+    }
+  ],
+  "stories": [
+    { "v": "-IJh17_1S9w", "likes": 282, "kg": "−32 kg · 4 Monate", "text": "Klasse. Richtig guter Typ. Mach auch WPF. Hab in den letzten vier Monaten, Stand heute, 32 kg abgenommen. Weiter geht's… 😊👍" },
+    { "v": "VaqqNEBavR0", "likes": 152, "kg": "−30 kg · 5,5 Monate", "text": "5 Monate Walkingpad, ca. 500 km — fast nur nebenher in Calls bei der Arbeit. Mit WPF in 5,5 Monaten über 30 kg abgenommen. Von Größe 3XL auf mittlerweile L/M." },
+    { "v": "4HHmbNWIWrA", "likes": 119, "kg": "−11 kg · 7 Wochen", "text": "Seit ca. 3 Wochen auf WPF umgestellt — obwohl ich anfangs skeptisch war, habe ich bereits 11 kg verloren 😊 und kann Hosen in Normalgrößen tragen." },
+    { "v": "69IzRoVbdUw", "likes": 97, "kg": "−20 kg · 5 Monate", "text": "Ich setze deine Tipps jetzt seit 5 Monaten um und habe fast 20 Kilo runter. Mir fehlen noch 3 Kilo und ich hab mein Idealgewicht wieder — das hatte ich zuletzt vor über 20 Jahren. 😊" },
+    { "v": "z2eXSgHxqAU", "likes": 44, "kg": "−53 kg · 2 Jahre", "text": "Durch dich habe ich in den letzten 2 Jahren bis jetzt 53 kg abgenommen. Ich finde Cardio nach dem Training so unfassbar wichtig!" },
+    { "v": "-IJh17_1S9w", "likes": 38, "kg": "−30 kg gesamt", "text": "Ich habe insgesamt fast 30 Kilo abgenommen. Die letzten 15 seit März mit WPF und bin so fit wie schon lange nicht mehr. 👍" },
+    { "v": "4HHmbNWIWrA", "likes": 26, "kg": "−27 kg · gehalten seit 2023", "text": "Habe voriges Jahr mit WPF −27 kg abgenommen und halte seit Dezember 2023 mein Gewicht ohne Verzicht!" },
+    { "v": "iDCpySWugs4", "likes": 17, "kg": "Heißhunger-Sieg", "text": "Hab meinem Mann die Strawberry Satisbites bestellt. Seitdem sitzt der abends nicht mehr mit einer ganzen Packung Süßigkeiten vorm PC, sondern gönnt sich einen (!) Satisbite." },
+    { "v": "0v2UA6NJFZ8", "likes": 10, "kg": "−35 kg · mit 17", "text": "Sehe auf TikTok immer wie du gehatet wirst. Ich bin 17 und habe letztes Jahr 35 kg abgenommen — ich finde dich extrem sympathisch, du erklärst alles ganz einfach." },
+    { "v": "V6Qk5xY4HYA", "likes": 6, "kg": "58 Jahre · Fressattacken", "text": "Ich bin 58 Jahre alt und kämpfe schon mein ganzes Leben mit Übergewicht und Fressattacken. Mit Deinem Konzept habe ich endlich das Richtige für mich gefunden." },
+    { "v": "Dan2S8lsSEe", "likes": 0, "kg": "−5 kg · mit 56", "text": "Ich bin 56, hab wegen dir auch mit den Shakes angefangen und bin minus 5 kg von 91 kg. Ich traue mich nicht, mich im Internet zu zeigen — genau wegen diesen [Hatern]." }
+  ],
+  "feedback": [
+    {
+      "id": "zone2",
+      "type": "fachlich",
+      "title": "Zone-2-Angabe im Sixpack-Video wird angezweifelt",
+      "note": "Likestärkster fachlicher Einwand der Stichprobe: '15% Steigung bei 5 km/h' sei für viele keine Zone 2 mehr. Kurze Klarstellung (Puls statt Steigung als Maß) würde den Einwand entkräften.",
+      "evidence": { "v": "0v2UA6NJFZ8", "likes": 9, "text": "Laufband mit 15% Steigung und 5kmh ist sicher alles, aber keine Zone 2… da explodiert mein Puls eher in Zone 5." }
+    },
+    {
+      "id": "fehler-vergleich",
+      "type": "fehler",
+      "title": "Vertauschte Zeichen in der Grafik bei Minute 12 (WPF erklärt)",
+      "note": "Aufmerksamer Hinweis mit Zeitstempel: Die Größer/Kleiner-Zeichen in der Kalorien-Grafik sind vertauscht. Bei 1,2 Mio. Views lohnt eine Korrektur-Infokarte im Video.",
+      "evidence": { "v": "-IJh17_1S9w", "likes": 2, "text": "Bei Minute 12:00 sind die größer/kleiner Zeichen vertauscht, es müsste <450 und <750 kcal heißen." }
+    },
+    {
+      "id": "literally",
+      "type": "stil",
+      "title": "Füllwort 'literally' fällt negativ auf",
+      "note": "Kleiner Stil-Hinweis mit überdurchschnittlichen Likes unter dem ZDF-Video — leicht abstellbar, wird von Zuschauern aktiv wahrgenommen.",
+      "evidence": { "v": "iDCpySWugs4", "likes": 3, "text": "Gutes und wichtiges Video, aber müsst ihr immer 'literally' sagen? 😮" }
+    },
+    {
+      "id": "animationen",
+      "type": "stil",
+      "title": "Neue Animationen: gut, aber teils zu viel",
+      "note": "Das überarbeitete Format kommt insgesamt sehr gut an ('noch verständlicher'), einzelne Zuschauer empfinden die Animationsdichte als zu hoch. Dosierung prüfen.",
+      "evidence": { "v": "-IJh17_1S9w", "likes": 2, "text": "Ich mag auch die neuen Animationen, aber an der ein oder anderen Stelle ist mir das doch zu viel." }
+    },
+    {
+      "id": "bildqualitaet",
+      "type": "technik",
+      "title": "Bildqualität/Framerate der Tagesschau-Reaktion kritisiert",
+      "note": "'Sieht aus wie 15 fps' — vermutlich Export- oder Upload-Problem bei diesem einen Video. Technik-Check vor dem nächsten Reaktionsformat.",
+      "evidence": { "v": "RQ3aYCGWs_A", "likes": 0, "text": "Warum ist das Bild so schlecht?! Dieses Kamera-Movement ist super schlecht. Sieht aus als wäre es mit 15 fps aufgenommen." }
+    },
+    {
+      "id": "preis",
+      "type": "produkt",
+      "title": "Preis-Barriere: 'Kann mir die Produkte nicht leisten' (wiederkehrend)",
+      "note": "Mehrere emotionale Kommentare von Menschen, die WPF machen wollen, aber am Preis scheitern (Alleinerziehende, Krankheit). Signal für More: Einsteiger-Bundle oder Budget-WPF-Video ('WPF nur mit Supermarkt-Produkten').",
+      "evidence": { "v": "-IJh17_1S9w", "likes": 2, "text": "Ich muss immer wieder pausieren da mir einfach das Geld als Mama dafür fehlt… Aber wird schon, dauert nur etwas länger 😂🤞" }
+    },
+    {
+      "id": "margen",
+      "type": "inhalt",
+      "title": "Margen-Beispiel (Minute 18, Tagesschau-Video) kam nicht an",
+      "note": "Mehrere Nachfragen zeigen: Das Rechenbeispiel zur Marge hat verwirrt statt überzeugt. Beim nächsten Wirtschafts-Argument einfacher rechnen oder einblenden.",
+      "evidence": { "v": "RQ3aYCGWs_A", "likes": 1, "text": "Bei deinem Margen-Beispiel ab Minute 18 bin ich kurz hängen geblieben und wollte nachfragen, ob ich da was falsch verstehe." }
+    },
+    {
+      "id": "leo-shaker",
+      "type": "produkt",
+      "title": "Leo-Shaker: Reseller-Frust und Checkout-Fehler beim Drop",
+      "note": "Mehrere IG-Kommentare berichten vom selben Muster: um 11:04 im Checkout, dann 'ausverkauft', während der Shaker kurz darauf ab 65 € auf Vinted/eBay steht. Dazu ein gemeldeter Systemfehler (Verifizierung + Liefergebiet). Ops-Signal für den nächsten Drop: Kauflimit pro Person + Checkout-Reservierung.",
+      "evidence": { "v": "Dau8SSFMyWd", "likes": 0, "text": "Auf Vinted, Kleinanzeigen und eBay werden die ab 65 € verkauft. War um 11:04 bereits im Checkout und danach galt er als ausverkauft. Einige haben sogar mehrere gekauft." }
+    }
+  ]
+}
