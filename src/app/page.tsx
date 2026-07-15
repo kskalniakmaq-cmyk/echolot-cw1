@@ -9,7 +9,6 @@ import {
   LikeBadge,
   Quote,
   SectionHeading,
-  StatCard,
   Tag,
 } from "@/components/ui";
 
@@ -96,7 +95,7 @@ export default function Home() {
               <img src="/logo_transparent.png" alt="Echolot Logo" className="size-8" />
             </div>
             <div>
-              <h1 className="text-base font-bold leading-none tracking-tight">
+              <h1 className="font-anton text-lg leading-none tracking-wide">
                 Echolot<span className="text-accent">.</span>
               </h1>
               <p className="mt-0.5 flex items-center gap-1.5 text-[10px] text-muted">
@@ -171,10 +170,12 @@ export default function Home() {
       </header>
 
       {/* Intro + KPIs */}
-      <section className="pt-8 sm:pt-12">
-        <h2 className="max-w-3xl text-2xl font-bold leading-tight tracking-tight sm:text-4xl">
-          Deine Community sagt dir längst,{" "}
-          <span className="text-accent">was sie sehen will.</span>
+      <section className="pt-10 sm:pt-16">
+        <p className="etikett text-muted">Community-Radar · YouTube / Instagram / TikTok</p>
+        <h2 className="font-anton mt-3 max-w-4xl text-[2.4rem] leading-[0.98] sm:text-6xl">
+          Deine Community sagt
+          <br />
+          dir längst, <span className="marker mt-2 inline-block -rotate-1">was sie sehen will.</span>
         </h2>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
           Echolot hört in die Kommentare unter deinen Posts rein — auf YouTube, Instagram und
@@ -183,27 +184,20 @@ export default function Home() {
           Erfolgsgeschichten, die dein bestes Marketing sind. Alles echte Kommentare, jede Zahl
           klickbar belegt.
         </p>
-        <div className="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
-          <StatCard
-            label="Kommentare · 3 Plattformen"
-            value={data.meta.commentCount.toLocaleString("de-DE")}
-            hint={`Top-Kommentare unter ${data.meta.videoCount} Posts auf YouTube, Instagram & TikTok`}
-          />
-          <StatCard
-            label="Offene Fragen"
-            value={String(data.meta.questionCount)}
-            hint="Kommentare mit direkter Frage an Chris"
-          />
-          <StatCard
-            label="Erfolgsgeschichten"
-            value={String(data.meta.storyCount)}
-            hint="Kommentare mit konkreter kg-Abnahme"
-          />
-          <StatCard
-            label="Content-Ideen"
-            value={String(data.ideas.length)}
-            hint="Aus Wünschen und Fragen destillierte Video-Ideen"
-          />
+        <div className="mt-8 flex flex-wrap gap-x-8 gap-y-4 border-l-2 border-accent pl-5">
+          {[
+            [data.meta.commentCount.toLocaleString("de-DE"), "Kommentare", `Top-Kommentare unter ${data.meta.videoCount} Posts auf YouTube, Instagram & TikTok`],
+            [String(data.meta.questionCount), "Offene Fragen", "Kommentare mit direkter Frage an Chris"],
+            [String(data.meta.storyCount), "Erfolgsgeschichten", "Kommentare mit konkreter kg-Abnahme"],
+            [String(data.ideas.length), "Content-Ideen", "Aus Wünschen und Fragen destillierte Video-Ideen"],
+          ].map(([value, label, hint]) => (
+            <div key={label} title={hint}>
+              <p className="font-anton text-3xl leading-none text-foreground sm:text-4xl">
+                {value}
+              </p>
+              <p className="etikett mt-1.5 text-muted">{label}</p>
+            </div>
+          ))}
         </div>
       </section>
 
@@ -218,7 +212,7 @@ export default function Home() {
         {data.ideas.map((idea, rank) => (
           <article
             key={idea.id}
-            className="card-in rounded-2xl border border-line bg-surface p-4 sm:p-5"
+            className="card-in lift rounded-2xl border border-line bg-surface p-4 sm:p-5"
           >
             <div className="flex flex-wrap items-start gap-3">
               <span className="mt-0.5 inline-flex size-7 shrink-0 items-center justify-center rounded-lg bg-surface-2 text-xs font-bold tabular-nums text-accent">
@@ -267,7 +261,7 @@ export default function Home() {
       />
       <div className="mt-5 grid gap-3 lg:grid-cols-2">
         {data.questions.map((q) => (
-          <article key={q.id} className="card-in rounded-2xl border border-line bg-surface p-4">
+          <article key={q.id} className="card-in lift rounded-2xl border border-line bg-surface p-4">
             <div className="flex items-start justify-between gap-3">
               <h3 className="text-[15px] font-bold leading-snug">{q.question}</h3>
               <span className="shrink-0 rounded-full bg-accent/10 px-2 py-0.5 text-[10px] font-bold tabular-nums text-accent">
@@ -289,7 +283,7 @@ export default function Home() {
       />
       <div className="mt-5 grid gap-3 lg:grid-cols-2">
         {data.myths.map((m) => (
-          <article key={m.id} className="card-in rounded-2xl border border-line bg-surface p-4">
+          <article key={m.id} className="card-in lift rounded-2xl border border-line bg-surface p-4">
             <p className="text-[10px] font-bold uppercase tracking-widest text-danger">
               Behauptung
             </p>
@@ -322,7 +316,7 @@ export default function Home() {
       />
       <div className="mt-5 columns-1 gap-3 sm:columns-2 lg:columns-3 [&>*]:mb-3 [&>*]:break-inside-avoid">
         {data.stories.map((s, i) => (
-          <article key={i} className="card-in rounded-2xl border border-line bg-surface p-4">
+          <article key={i} className="card-in lift rounded-2xl border border-line bg-surface p-4">
             <div className="flex items-center justify-between gap-2">
               <span className="rounded-lg bg-ok/10 px-2 py-1 text-xs font-bold text-ok">
                 {s.kg}
@@ -346,7 +340,7 @@ export default function Home() {
         {data.feedback.map((f) => (
           <article
             key={f.id}
-            className="card-in flex flex-col gap-2 rounded-2xl border border-line bg-surface p-4 sm:flex-row sm:items-start sm:gap-4"
+            className="card-in lift flex flex-col gap-2 rounded-2xl border border-line bg-surface p-4 sm:flex-row sm:items-start sm:gap-4"
           >
             <span
               className={`inline-flex w-fit shrink-0 rounded-md border px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider ${FEEDBACK_BADGE[f.type]}`}
@@ -432,7 +426,7 @@ export default function Home() {
             href={v.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="card-in flex items-center gap-3 rounded-xl border border-line bg-surface p-2.5 transition-colors hover:border-accent/30"
+            className="card-in lift flex items-center gap-3 rounded-xl border border-line bg-surface p-2.5"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img

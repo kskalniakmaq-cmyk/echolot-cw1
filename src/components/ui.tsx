@@ -40,10 +40,10 @@ export function SectionHeading({
   id: string;
 }) {
   return (
-    <div id={id} className="scroll-mt-20 pt-10 sm:pt-14">
-      <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-accent">{kicker}</p>
-      <h2 className="mt-1 text-xl font-bold tracking-tight sm:text-2xl">{title}</h2>
-      <p className="mt-1 max-w-2xl text-sm leading-relaxed text-muted">{sub}</p>
+    <div id={id} className="scroll-mt-20 pt-12 sm:pt-16">
+      <p className="etikett text-accent">{kicker}</p>
+      <h2 className="font-anton mt-2 text-2xl leading-[1.08] sm:text-4xl">{title}</h2>
+      <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">{sub}</p>
     </div>
   );
 }
