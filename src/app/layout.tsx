@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://echolot-red.vercel.app"),
   title: "Echolot — Das Community-Ohr für Chris",
   description:
     "Hört in die Kommentare rein: destilliert aus echten YouTube-Kommentaren Content-Ideen, offene Fragen, Mythen im eigenen Publikum und Erfolgsgeschichten.",
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
     siteName: "Echolot",
     locale: "de_DE",
     type: "website",
+    images: [{ url: "/og.png", width: 1200, height: 630 }],
   },
 };
 
